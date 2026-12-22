@@ -1,0 +1,79 @@
+Package: polvo-aic8800dc-6.12.117+deb13-amd64
+Architecture: amd64
+Version: 39
+Maintainer: Polvo OS <polvo-os@localhost>
+Depends: linux-image-6.12.117+deb13-amd64
+Filename: pool/main/p/polvo-aic8800dc-6.12.117+deb13-amd64/polvo-aic8800dc-6.12.117+deb13-amd64_39_amd64.deb
+Size: 1032968
+MD5sum: 4132a6e3dba5b583dfd697ed68ac72aa
+SHA1: 42b0d99fdf8a5af9d66ef76e0c56cb83fe084810
+SHA256: 3b1fc4a413b7b5efa03b742fc1de4ef7a2b68469e03e496a9dab5a45842f1027
+SHA512: 9ef7dcbcd62ab06cb394d2f47533b9ad277579fc95c4a67061c266045fbc080bc9513533e74cc8dc4299dc211149039c8f5a2337f70d74fadc98581cda36f22b
+Description: Driver Wi-Fi AIC8800DC para o kernel 6.12.117+deb13-amd64
+ Modulo aic8800_fdrv/aic_load_fw compilado para este kernel
+ exato, firmware aic8800DC/aic8800D80 e regra udev.
+
+Package: polvo-desktop
+Architecture: amd64
+Version: 0.1.0+polvo39
+Priority: optional
+Section: x11
+Maintainer: Polvo Desktop contributors
+Installed-Size: 40500
+Depends: libc6, libgcc-s1, libwayland-client0, libpipewire-0.3-0t64, libxkbcommon0, libgbm1, libseat1, libudev1, libinput10, libwayland-server0, fonts-cantarell, libpam0g
+Recommends: niri, dbus, libegl1, libgles2, xwayland
+Suggests: foot, swaybg, mako-notifier, network-manager-gnome, gnome-keyring, swaylock
+Filename: pool/main/p/polvo-desktop/polvo-desktop_0.1.0+polvo39_amd64.deb
+Size: 10095676
+MD5sum: 6a9259a287941753f1ed167b564d676e
+SHA1: 27309c47b4aed666a9a14a5069b164cac6c62ee6
+SHA256: bdc700b44743acfd0e50008ebe8e6de0ebfbe03ff130094702c00e0904d0cb3b
+SHA512: 47b03fd9d84f304241a122e85381057f093e7e4cc0acde9ac3775ea3955b405f758209ca895dfbd487780c9ed6e841ccd5ae4e98eaf65fa473a5533ec8d91701
+Description: Polvo Desktop - ambiente gráfico independente (0.1)
+
+Package: polvo-os-config
+Architecture: all
+Version: 39
+Maintainer: Polvo OS <polvo-os@localhost>
+Depends: polvo-os-keyring
+Filename: pool/main/p/polvo-os-config/polvo-os-config_39_all.deb
+Size: 4852
+MD5sum: d06b83a0f4888887556d99b8bf7b8028
+SHA1: 232895f7f233df11923b64e18d5180233fd5d7d5
+SHA256: 7fb8ac221822b5575c2c8c2ebd622d464c2a4f23aa57ed384ccc46d919db4e0e
+SHA512: 930cccbf3710ae2aa5465979736d4d6c0f5eef16ea1f0e2c839440f66d5e1aa29a2013db8894c8033edf443d1409cf6bd42e0c4f357f3a05d691f10771784488
+Description: Configuracao do sistema Polvo OS (Fase 39)
+ Fontes apt (Debian, Dux Labs, Polvo), trava do metapacote de
+ kernel do Debian, marcador de fase, os-release, botao
+ Atualizar e reparo de atualizacao.
+
+Package: polvo-os-keyring
+Architecture: all
+Version: 39
+Maintainer: Polvo OS <polvo-os@localhost>
+Filename: pool/main/p/polvo-os-keyring/polvo-os-keyring_39_all.deb
+Size: 2220
+MD5sum: a8149b35b7f1c716ed3747bf4efac971
+SHA1: af3ee1ed91ad7a684f37080830776c4e28aed08b
+SHA256: af03f0a9e03baea354d03afab8dbf48c1a7604913bbc770d2999f35b5e389a3d
+SHA512: 72d55b8fb5e69a9af85f336aec28199b423b4cad710b0df4515ed83a6555acc3cfee85dd451f6ea23988a7cb4d4f50f9717f2e0b0b9946e40b9888a532fb07bf
+Description: Chave publica e fonte apt do Polvo OS
+ Chave de assinatura do repositorio apt do Polvo OS e o arquivo
+ de fonte (deb822) que aponta para ele. A confianca nasce da ISO.
+
+Package: polvo-os
+Architecture: all
+Version: 39
+Maintainer: Polvo OS <polvo-os@localhost>
+Depends: linux-image-6.12.117+deb13-amd64, polvo-aic8800dc-6.12.117+deb13-amd64, polvo-os-config (= 39), polvo-os-keyring (>= 39), polvo-desktop (>= 0.1.0-1), packagekit, gnome-software, gnome-software-plugin-deb
+Conflicts: linux-image-amd64
+Filename: pool/main/p/polvo-os/polvo-os_39_all.deb
+Size: 1220
+MD5sum: 58654011f27e58518f6515071269acc2
+SHA1: 5ce08be3ce175950686950b96481e411e62e5e93
+SHA256: 694bbb46df0394b0f5b4bf65cc77d3b7fd2ca59b4542a19a3955e716463ba366
+SHA512: a4dd5e1ceb85ea7ab225e00ae002e7d919298e331527e55950ee934c989a1f1ba0f8b5cb2508682fee7c6fdff4d652e59d3ef0f56c99b708923569525d82e097
+Description: Polvo OS — Fase 39 (metapacote)
+ Marcador da fase e trava kernel x driver Wi-Fi: kernel novo
+ so entra junto do driver AIC8800DC compilado para ele.
+
