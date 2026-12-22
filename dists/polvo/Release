@@ -1,0 +1,28 @@
+Architectures: amd64
+Codename: polvo
+Components: main
+Valid-Until: Mon, 22 Mar 2027 16:58:49 UTC
+Date: Tue, 22 Dec 2026 16:58:49 +0000
+Label: Polvo OS
+Origin: Polvo OS
+Suite: polvo
+MD5Sum:
+ 0464e7dbcbf5007e8608f527ba99acb0              138 Release
+ 7db493cde5b99af9f12901e05db95729             3909 main/binary-amd64/Packages
+ 7b4f2796769adac56d5bee94be8aa601             1922 main/binary-amd64/Packages.gz
+ d114e1a2a6613f79fc406d09af2bdd6a             1948 main/binary-amd64/Packages.xz
+SHA1:
+ 9af6e24ae96bb69113884f0ac069478295e5d95c              138 Release
+ d5703288eef54ac1f307f7b2085bbbb07d0658ac             3909 main/binary-amd64/Packages
+ 52cea68791825df6e2f5ca7406be00048b03bf6a             1922 main/binary-amd64/Packages.gz
+ b35ee116d15434153c37669a7d3495ba664c3541             1948 main/binary-amd64/Packages.xz
+SHA256:
+ ceadbb1ba594a430986990b477c48220b9f6442eaee64c110d0555f3c0759e44              138 Release
+ 18f152e21811e5794c2a88d5f41d32baef3bf26b4ea20637a3e8602c51c14bb9             3909 main/binary-amd64/Packages
+ eced9fd504e790cd55a43d7bb34cba3efda1dd31d850fd3b58adbbbd70010a5e             1922 main/binary-amd64/Packages.gz
+ 38b0a2825b1e3c352734e07ae09b149c16ecd74426c20630b0b865d7fbd2e00c             1948 main/binary-amd64/Packages.xz
+SHA512:
+ 61d0a32bd259c872d5c78b19c2a00848744b93adb87546e7d7f6daa521541116fb935d20761755704f62810471fbf56f875d09514725b9007477b65885122e8b              138 Release
+ 4328244e56dc67e06c9a9815962db6ea782db798bf62cbb77cdde40e008465e70ac84668bf3002f8be90cc7cdb6531c1e48811a09f8ca25bde62d767713c5f55             3909 main/binary-amd64/Packages
+ 1727885b4fb56afded5898fd97dc15e0a5b7b372f6fdd132a40f231b0c215c189917ad129887af8c0e05d7773fcf95f9ebbe7f26c4dfd358d0cbc7b7b3f0cc15             1922 main/binary-amd64/Packages.gz
+ fde366cc52fb7853fc38ce0f9af2015584774e86e277a5af547728f8be4565668cbe026ce54a611a837e8f5f5bf85295865777c947b509e8af25cc984d04d1cb             1948 main/binary-amd64/Packages.xz
