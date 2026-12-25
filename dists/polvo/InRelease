@@ -4,44 +4,44 @@ Hash: SHA512
 Architectures: amd64
 Codename: polvo
 Components: main
-Valid-Until: Mon, 22 Mar 2027 16:58:49 UTC
-Date: Tue, 22 Dec 2026 16:58:49 +0000
+Valid-Until: Thu, 25 Mar 2027 16:30:55 UTC
+Date: Fri, 25 Dec 2026 16:30:55 +0000
 Label: Polvo OS
 Origin: Polvo OS
 Suite: polvo
 MD5Sum:
- 0464e7dbcbf5007e8608f527ba99acb0              138 Release
- 7db493cde5b99af9f12901e05db95729             3909 main/binary-amd64/Packages
- 7b4f2796769adac56d5bee94be8aa601             1922 main/binary-amd64/Packages.gz
- d114e1a2a6613f79fc406d09af2bdd6a             1948 main/binary-amd64/Packages.xz
+ be985adfa346a2375f2405a674111e2a              138 Release
+ 34473c11b8f4210c66ed50172ea1c6c2             5169 main/binary-amd64/Packages
+ 7edd5646ff381211cb107ba7bd838668             2578 main/binary-amd64/Packages.gz
+ 1e6d62af387c8d50b09e899416106e48             2560 main/binary-amd64/Packages.xz
 SHA1:
- 9af6e24ae96bb69113884f0ac069478295e5d95c              138 Release
- d5703288eef54ac1f307f7b2085bbbb07d0658ac             3909 main/binary-amd64/Packages
- 52cea68791825df6e2f5ca7406be00048b03bf6a             1922 main/binary-amd64/Packages.gz
- b35ee116d15434153c37669a7d3495ba664c3541             1948 main/binary-amd64/Packages.xz
+ 4afca87a4041cebe8452da3826c565b4fec3b76d              138 Release
+ 729f37b16f6b7d37bb797beeaac24198e1ecadbf             5169 main/binary-amd64/Packages
+ 944a0399ed84d26cefa40d9ed3c0132993b40c76             2578 main/binary-amd64/Packages.gz
+ 7db11b78687330c8a4ff40ae6426a282f333fe2f             2560 main/binary-amd64/Packages.xz
 SHA256:
- ceadbb1ba594a430986990b477c48220b9f6442eaee64c110d0555f3c0759e44              138 Release
- 18f152e21811e5794c2a88d5f41d32baef3bf26b4ea20637a3e8602c51c14bb9             3909 main/binary-amd64/Packages
- eced9fd504e790cd55a43d7bb34cba3efda1dd31d850fd3b58adbbbd70010a5e             1922 main/binary-amd64/Packages.gz
- 38b0a2825b1e3c352734e07ae09b149c16ecd74426c20630b0b865d7fbd2e00c             1948 main/binary-amd64/Packages.xz
+ e906c209eb22bb29b869396fc79cea4f6aec0d5d015228b274ad64bb486acf98              138 Release
+ 988ce4e370d9933f40736b5bf60d1c50ceb9d285d20417f6d0dcaf7ee9872fb3             5169 main/binary-amd64/Packages
+ 6264230aab0bd2b86d17f589a27774649eefd6a486b33dffe0e0fab2f3ce4ba1             2578 main/binary-amd64/Packages.gz
+ 805f305bb58d063667a91e5e714f69f438b8b7a1be38640111584ad93ca492fc             2560 main/binary-amd64/Packages.xz
 SHA512:
- 61d0a32bd259c872d5c78b19c2a00848744b93adb87546e7d7f6daa521541116fb935d20761755704f62810471fbf56f875d09514725b9007477b65885122e8b              138 Release
- 4328244e56dc67e06c9a9815962db6ea782db798bf62cbb77cdde40e008465e70ac84668bf3002f8be90cc7cdb6531c1e48811a09f8ca25bde62d767713c5f55             3909 main/binary-amd64/Packages
- 1727885b4fb56afded5898fd97dc15e0a5b7b372f6fdd132a40f231b0c215c189917ad129887af8c0e05d7773fcf95f9ebbe7f26c4dfd358d0cbc7b7b3f0cc15             1922 main/binary-amd64/Packages.gz
- fde366cc52fb7853fc38ce0f9af2015584774e86e277a5af547728f8be4565668cbe026ce54a611a837e8f5f5bf85295865777c947b509e8af25cc984d04d1cb             1948 main/binary-amd64/Packages.xz
+ 14c1d6ef44c78b5db5f51b3344e4d0dab85bf2dc2d52a0efdc4492bc6a9aec0380eab5a5f42dcd35cd7ef8041a3cf517d8af5a01fbf7e25c2ccadb43e8c7c3bc              138 Release
+ 9ef0077c935b2b127f7dc087c62e7cef1e816769595dca13b783e54af8424b692f268493e8e5e936083b305009b3bbea55ad7bf156f5bcf9987448dd7620ebfa             5169 main/binary-amd64/Packages
+ fd6340d13c78598789b66db89ffbc61aa4e32b3fe0f76d61a92e128d910e03c39cd8801423cec04f20f6bb2fc483a9e464e1074db35b2e1ed17615ac0f6a9636             2578 main/binary-amd64/Packages.gz
+ 51517e41065a6e0317b96ec9cb77d5dbbb6769bd503b3724a514e212927ffef0972d0e5d8195e68060bc143654a5468a4fde8844032d6c67f9600e317820235c             2560 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEOffD+lwq7qRScoSXbc9AaCoJrQ8FAmsqrEkACgkQbc9AaCoJ
-rQ/Ezw//WClijTGZCbFVvGj++MhYnTrO86EtJ9LLuI5eIQEbmUGkX/NmS10DU6fa
-vnMml8A2mtaVmdYymPZ8htv/rk4KZW7jbflWA/vMNfB1SANcu0WX1HCBxoyP5vaw
-cbw+ClcJbbHUQpgaBnjvc60UCIzAfUiRi3/xeOAgJ8cPC/J1wYjRAjEg9SfBSR9m
-f2a9gJ6WQjlD1/ZtbN0vjM7TE1KIZYwK/FaishcU9TKi4iqQdG3UPoZh9ApeTxk7
-Es/OV2qwx+GhYywORHmpslTtWUw301Vmq+c1efkIhwh6U8JXKk4MRnqN59Pz3sS3
-EDxinOJLqdh3HlUOIUzbynaDX8jl/5euzNgsUzVAdALHYgWq+G1EaZEIX4GKsBk7
-cx00bZAaC2pbAn6Q7k1gFzjSf52WS1Uq3escrTLQrXYCO0YY1nQ7lnrEQBTJrlSd
-Y1xTtdtGV3FTB/zG8ErauDNqmgeUte1DDLBVpUCoaSeqM2+UPAq25Bujl8quCymp
-QMFgCPwt5PqAokhjMrVGkK2OCySBEOlCfQXoIrnjRoDMY6YN/3nKUW0UhBPIY5B+
-P3nwZzs8HAa2v3d3xXODh2HVmTsMCLXTaxRIr9qDsA1s1KPDEhMA4bunciX7xjrG
-UK2tTOc9qkaiXnJ12cWL3v0ji0ZRJDKqglJyb9OBnWvDnG5/FXo=
-=eHBN
+iQIzBAEBCgAdFiEEOffD+lwq7qRScoSXbc9AaCoJrQ8FAmsumkAACgkQbc9AaCoJ
+rQ/6JQ/9FD1GeElNr/8R0aT1hkAy97HNNEOxpEqSK0FH+DpW/7BmcZ6eOUSczxSm
+4EG/nrC1vzUZwhUqQ05I/+oCmPJ0iP/vqOVnaJts2eW7AGJdhB8VcnyQgVq2O9u5
+rQ7YG1T/z8r2056mnJJnetRa8w+O9L3N+rWaQNLvHrYulqewIH8Gu2xmO56D1ttS
+of7/zciQN9sHCKP5E4yjPVKwDjIh5q4TOAN6Mh+tN/l4DZqSRcKBkAE5lZf+80co
+ugAhbiLlYM71gglZRJ49/EqyCGHsLIkvfLQeQg+0Ho+9yL+ijKWP6mzjQbhd6Npr
+58TXPwqCZGib3NrlpUZPpFeDFz9KnRPAu2BLuqOKnu8Ep8qEp6R8TM3Eg9iZCgwx
+pzgLw+y1SrJwk1wY6sYw5lJCUluDpZVSEVcqrUyrDfH90sdgWI5Exfa2dxjZqwMr
+qQPUD4/QD2s21t8H9gDi8vto3tNJc2qYPrqTjjo3qXUahRHDHRifH7XW5uUlU6w9
+UvMo8PkbAfNSag32BD+mABO2Pm8sqpNTfUKdN6Talis4sdf7kdGJfrVSNAWBq4tN
+W3H6iBCF+gOLBBtb7+LAVhhbV/vvqNQnmd3JXSD4z/JMDzLYZSYnpj6o7Xe3F3Po
+n75zKn1wPg6c/MlBHahU+yiH+CuQypnGeDJIT2XP3LeBWeCYrS4=
+=kNkq
 -----END PGP SIGNATURE-----
