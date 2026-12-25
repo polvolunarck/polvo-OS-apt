@@ -58,6 +58,41 @@ SHA256: bdc700b44743acfd0e50008ebe8e6de0ebfbe03ff130094702c00e0904d0cb3b
 SHA512: 47b03fd9d84f304241a122e85381057f093e7e4cc0acde9ac3775ea3955b405f758209ca895dfbd487780c9ed6e841ccd5ae4e98eaf65fa473a5533ec8d91701
 Description: Polvo Desktop - ambiente gráfico independente (0.1)
 
+Package: polvo-desktop
+Architecture: amd64
+Version: 0.1.0+polvo40
+Priority: optional
+Section: x11
+Maintainer: Polvo Desktop contributors
+Installed-Size: 57848
+Depends: apt, libc6, libgcc-s1, libwayland-client0, libpipewire-0.3-0t64, libxkbcommon0, libgbm1, libseat1, libudev1, libinput10, libwayland-server0, fonts-cantarell, libpam0g
+Recommends: niri, dbus, libegl1, libgles2, xwayland, packagekit, pkexec, flatpak
+Suggests: foot, swaybg, mako-notifier, network-manager-gnome, gnome-keyring, swaylock
+Filename: pool/main/p/polvo-desktop/polvo-desktop_0.1.0+polvo40_amd64.deb
+Size: 14325514
+MD5sum: 6d54c3a33c2047899a63e1452166d51e
+SHA1: 9894e500df71b88725b384d53f2d300b8a55b0e9
+SHA256: ad9e155d367af0a6f38dca9c9003b4bed7d62ebf711c421035d631a529f0df3b
+SHA512: 750a3cd5c3f9098c7f8b3f9e3af5df0ed82d27d1546c9370cedf61e17ec22b9be54b2090d97e67f76812e269938e94366c7ae9452ba7616818c69ced3d879c48
+Description: Polvo Desktop - ambiente gráfico independente (0.1)
+ Ambiente gráfico Linux independente, inspirado no GNOME, com shell
+ e renderizador próprios, sobre o compositor Niri (1ª geração).
+ O pacote traz os binários polvo-shell, polvo-settings,
+ polvo-runner e polvo-store (a Loja de aplicativos:
+ Explorar/Instalados/Atualizações via PackageKit ou apt
+ via polkit, Flatpak quando presente, instalação de
+ arquivo .deb), a sessão Wayland "Polvo Desktop" (Niri com a
+ configuração do Polvo) e um exemplo de configuração.
+ .
+ A Fase 12 inclui o binário polvo-compositor (o compositor
+ próprio, 2ª geração, experimental) e a sessão Wayland
+ "Polvo Desktop (compositor próprio)" — ela aparece no seletor
+ de sessão do login, mas NÃO é o padrão: o padrão continua a
+ sessão Niri.
+ .
+ Sem o Niri (repositório Dux Labs, fora do Debian) a sessão não
+ inicia, mas os binários e o `polvo-settings` continuam usáveis.
+
 Package: polvo-os-config
 Architecture: all
 Version: 39
@@ -73,6 +108,26 @@ Description: Configuracao do sistema Polvo OS (Fase 39)
  Fontes apt (Debian, Dux Labs, Polvo), trava do metapacote de
  kernel do Debian, marcador de fase, os-release, botao
  Atualizar e reparo de atualizacao.
+
+Package: polvo-os-config
+Architecture: all
+Version: 40
+Maintainer: Polvo OS <polvo-os@localhost>
+Depends: polvo-os-keyring, curl, wget
+Filename: pool/main/p/polvo-os-config/polvo-os-config_40_all.deb
+Size: 6784
+MD5sum: 963622625fde455565d205ede8c1d5f2
+SHA1: 2db7b68ee09f595df23ad2c0b8cd769329e513a8
+SHA256: 0d75de35859dbe659644fdd1519abe95fac5053ec1cbf6ac8978d4b7d85cec81
+SHA512: 9ba4afb25513103967c3a3367a209bf4bbd4ceac2264c98749a7dca66a19f87d4daeef7d5581df91a21948ac3bed247838f696ee2b33191ba546d47aa5c4bb04
+Description: Configuracao do sistema Polvo OS (Fase 40)
+ Fontes apt (Debian, Dux Labs, Polvo), trava do metapacote de
+ kernel do Debian, marcador de fase, os-release, botao
+ Atualizar e reparo de atualizacao.
+ Fase 40: o postinst repara instalacoes da Fase 39 que ficaram
+ sem driver/fonte/chave: apaga o debian.list errado do
+ apt-setup, ativa as fontes, garante a chave do repo e traz
+ curl e wget como dependencia.
 
 Package: polvo-os-keyring
 Architecture: all
@@ -103,4 +158,21 @@ SHA512: a4dd5e1ceb85ea7ab225e00ae002e7d919298e331527e55950ee934c989a1f1ba0f8b5cb
 Description: Polvo OS — Fase 39 (metapacote)
  Marcador da fase e trava kernel x driver Wi-Fi: kernel novo
  so entra junto do driver AIC8800DC compilado para ele.
+
+Package: polvo-os
+Architecture: all
+Version: 40
+Maintainer: Polvo OS <polvo-os@localhost>
+Depends: linux-image-6.12.117+deb13-amd64, polvo-aic8800dc-6.12.117+deb13-amd64, polvo-os-config (= 40), polvo-os-keyring (>= 39), polvo-desktop (>= 0.1.0+polvo40), curl, wget, flatpak, packagekit, gnome-software, gnome-software-plugin-deb
+Filename: pool/main/p/polvo-os/polvo-os_40_all.deb
+Size: 766
+MD5sum: ce601b4544c8ec86d4b21593eb1f1cdb
+SHA1: edde22db8e8c82dd5628d271b3163e94a75c22e1
+SHA256: 8c2d81e6b993377c72f11c55d1eb1a9ad73f997a5d016c29c77aa18c09d6f215
+SHA512: a2b5ffba2be70339da4a1c79497c0530b26a1a4765b38e2b6e92729749414310fa7ce1ecc4b29e1645c99fb7185be6ea268b57daf37188d60f80c1f0de03e3c2
+Description: Polvo OS — Fase 40 (metapacote)
+ Marcador da fase e trava kernel x driver Wi-Fi: kernel novo
+ so entra junto do driver AIC8800DC compilado para ele.
+ Fase 40: conserto do instalador (driver/fontes/chave levados
+ ao disco) e curl, wget e flatpak como parte do sistema.
 
