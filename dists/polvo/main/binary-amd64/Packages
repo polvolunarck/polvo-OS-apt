@@ -1,3 +1,30 @@
+Package: curl
+Architecture: amd64
+Version: 8.14.1-2+deb13u7
+Multi-Arch: foreign
+Priority: optional
+Section: web
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Installed-Size: 495
+Depends: libc6 (>= 2.34), libcurl4t64 (= 8.14.1-2+deb13u7), zlib1g (>= 1:1.1.4)
+Recommends: bash-completion
+Filename: pool/main/c/curl/curl_8.14.1-2+deb13u7_amd64.deb
+Size: 270212
+MD5sum: 95006c68ab3ee6f4d7acf53c8e681af3
+SHA1: 32d5bf07bca6557ba93484aa74018ae09f421adc
+SHA256: 135636bd8b713c582d33e50ec4e36ea55cc3c5da3f12bbeb6b87d2bcbd3a0649
+SHA512: ca8b7268e9760c645066eaf131b9a615a81e7bed99a7d532d5388babf8dfde6396c0816954138cb4c1beadd342774214a0403f795a7c86e308a7ad3840369bd7
+Homepage: https://curl.se/
+Description: command line tool for transferring data with URL syntax
+ curl is a command line tool for transferring data with URL syntax, supporting
+ DICT, FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3,
+ POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ curl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP form
+ based upload, proxies, cookies, user+password authentication (Basic, Digest,
+ NTLM, Negotiate, kerberos...), file transfer resume, proxy tunneling and a
+ busload of other useful tricks.
+
 Package: polvo-aic8800dc-6.12.117+deb13-amd64
 Architecture: amd64
 Version: 39
